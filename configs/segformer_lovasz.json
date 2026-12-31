@@ -1,0 +1,19 @@
+{
+  "model": "segformer",
+  "lovasz_weight": 1.0,
+  "optimizer": "adamw",
+  "lr": 6e-05,
+  "weight_decay": 0.01,
+  "schedule": "poly",
+  "warmup_iters": 1500,
+  "head_lr_mult": 10,
+  "amp": true,
+  "epochs": 80,
+  "batch_size": 5,
+  "ema": 0.999,
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

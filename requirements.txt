@@ -1,0 +1,7 @@
+# versions used for the experiments (Python 3.10, CUDA 12.8)
+torch==2.11.0
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+tifffile==2025.5.10
+safetensors==0.8.0

@@ -1,0 +1,22 @@
+{
+  "model": "marinext",
+  "lovasz_weight": 0.0,
+  "optimizer": "adam",
+  "lr": 0.0002,
+  "weight_decay": 0.0,
+  "schedule": "multistep",
+  "lr_steps": [
+    45,
+    65
+  ],
+  "head_lr_mult": 1,
+  "amp": false,
+  "epochs": 80,
+  "batch_size": 5,
+  "ema": 0.999,
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}
